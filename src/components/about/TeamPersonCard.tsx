@@ -1,3 +1,6 @@
+"use client";
+
+import { motion, useReducedMotion } from "framer-motion";
 import { LeadershipAvatar } from "@/components/about/LeadershipAvatar";
 import type { TeamPerson } from "@/lib/data/team-leadership";
 
@@ -15,10 +18,16 @@ export function TeamPersonCard({
   person,
   avatarClass = "h-32 w-32 sm:h-36 sm:w-36",
 }: TeamPersonCardProps) {
+  const reduce = useReducedMotion();
   const label = person.fullName ?? roleLine(person);
 
   return (
-    <li className="flex max-w-[14rem] flex-col items-center text-center">
+    <motion.li
+      className="flex max-w-[14rem] flex-col items-center text-center"
+      whileHover={
+        reduce ? undefined : { y: -4, transition: { type: "spring", stiffness: 420, damping: 22 } }
+      }
+    >
       <LeadershipAvatar
         src={person.imageSrc}
         alt={label}
@@ -33,6 +42,6 @@ export function TeamPersonCard({
       ) : (
         <p className="mt-3 text-sm font-semibold capitalize leading-snug text-primary sm:text-base">{roleLine(person)}</p>
       )}
-    </li>
+    </motion.li>
   );
 }

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { FadeUp } from "@/animations/FadeUp";
+import { MotionReveal } from "@/animations/MotionReveal";
 import { ContactForm } from "@/components/contact/ContactForm";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -18,7 +18,7 @@ export default function ContactPage() {
     <section className="py-16 sm:py-24">
       <Container>
         <div className="grid gap-12 lg:grid-cols-[1fr_1.05fr]">
-          <FadeUp>
+          <MotionReveal variant="slideRight">
             <SectionHeading
               eyebrow="Contact"
               title="Tell us about volumes, chilling needs, and dispatch timelines."
@@ -27,7 +27,7 @@ export default function ContactPage() {
             <div className="mt-8 space-y-3 text-sm text-muted-foreground">
               <p>
                 <span className="font-semibold text-foreground">Phone:</span>{" "}
-                <a className="hover:text-foreground" href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}>
+                <a className="hover:text-foreground" href={`tel:${siteConfig.phone.replace(/[\s-]/g, "")}`}>
                   {siteConfig.phone}
                 </a>
               </p>
@@ -41,11 +41,11 @@ export default function ContactPage() {
                 <span className="font-semibold text-foreground">Office:</span> {siteConfig.address}
               </p>
             </div>
-          </FadeUp>
+          </MotionReveal>
 
-          <FadeUp delay={0.08}>
+          <MotionReveal variant="slideLeft" delay={0.1}>
             <ContactForm />
-          </FadeUp>
+          </MotionReveal>
         </div>
       </Container>
     </section>

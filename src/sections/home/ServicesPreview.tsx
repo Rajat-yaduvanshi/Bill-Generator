@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { FadeUp } from "@/animations/FadeUp";
+import { MotionReveal } from "@/animations/MotionReveal";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ServiceCardsGrid } from "@/components/services/ServiceCardsGrid";
@@ -18,11 +19,11 @@ export function ServicesPreview() {
 
         <ServiceCardsGrid />
 
-        <FadeUp delay={0.04} className="mt-10">
-          <Link prefetch href="/services" className="text-sm font-semibold text-primary hover:underline">
+        <MotionReveal variant="fadeUp" delay={0.06} className="mt-10">
+          <Link prefetch href="/services" className="inline-flex text-sm font-semibold text-primary hover:underline">
             Explore all services
           </Link>
-        </FadeUp>
+        </MotionReveal>
       </Container>
     </section>
   );

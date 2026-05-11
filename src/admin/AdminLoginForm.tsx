@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { startTransition, useState } from "react";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { ADMIN_DEMO_PASSWORD, ADMIN_DEMO_USER_ID } from "@/lib/auth/admin-config";
@@ -10,6 +10,7 @@ import { useAdminSession } from "@/lib/auth/AdminSessionContext";
 
 export function AdminLoginForm() {
   const router = useRouter();
+  const reduce = useReducedMotion();
   const { login } = useAdminSession();
   const [userId, setUserId] = useState("");
   const [password, setPassword] = useState("");
@@ -18,9 +19,9 @@ export function AdminLoginForm() {
   return (
     <Container className="max-w-md py-16 sm:py-24">
       <motion.div
-        initial={{ opacity: 1, y: 8 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
+        initial={reduce ? { opacity: 1, y: 0, scale: 1 } : { opacity: 0, y: 20, scale: 0.98 }}
+        animate={{ opacity: 1, y: 0, scale: 1 }}
+        transition={{ duration: reduce ? 0 : 0.38, ease: [0.22, 1, 0.36, 1] }}
         className="rounded-3xl border border-border bg-white p-8 shadow-sm"
       >
         <h1 className="text-2xl font-semibold tracking-tight text-foreground">Admin login</h1>

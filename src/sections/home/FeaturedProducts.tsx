@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FadeUp } from "@/animations/FadeUp";
+import { MotionReveal } from "@/animations/MotionReveal";
 import { Card } from "@/components/ui/Card";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -21,7 +22,7 @@ export function FeaturedProducts() {
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {products.map((product, index) => (
-            <FadeUp key={product.id} delay={index * 0.02}>
+            <MotionReveal key={product.id} delay={index * 0.06} variant="fadeScale" className="h-full">
               <Card className="flex h-full flex-col overflow-hidden p-0">
                 <div className="relative aspect-[4/3]">
                   <Image
@@ -44,7 +45,7 @@ export function FeaturedProducts() {
                   </Link>
                 </div>
               </Card>
-            </FadeUp>
+            </MotionReveal>
           ))}
         </div>
       </Container>

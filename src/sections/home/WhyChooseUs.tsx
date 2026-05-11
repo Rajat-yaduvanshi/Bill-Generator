@@ -1,4 +1,5 @@
 import { FadeUp } from "@/animations/FadeUp";
+import { MotionReveal } from "@/animations/MotionReveal";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
@@ -34,14 +35,12 @@ export function WhyChooseUs() {
 
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {reasons.map((reason, index) => (
-            <FadeUp
-              key={reason.title}
-              delay={index * 0.06}
-              className="rounded-2xl border border-white/15 bg-white/5 p-6 backdrop-blur-sm"
-            >
-              <h3 className="text-lg font-semibold tracking-tight">{reason.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-primary-foreground/80">{reason.body}</p>
-            </FadeUp>
+            <MotionReveal key={reason.title} delay={index * 0.09} variant="fadeScale">
+              <div className="h-full rounded-2xl border border-white/15 bg-white/5 p-6 backdrop-blur-sm transition-transform duration-300 hover:-translate-y-0.5">
+                <h3 className="text-lg font-semibold tracking-tight">{reason.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-primary-foreground/80">{reason.body}</p>
+              </div>
+            </MotionReveal>
           ))}
         </div>
       </Container>

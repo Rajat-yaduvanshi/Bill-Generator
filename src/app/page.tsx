@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { siteConfig } from "@/lib/data/company";
 import { CompanyIntro } from "@/sections/home/CompanyIntro";
+import { DairyStoryGallery } from "@/sections/home/DairyStoryGallery";
 import { ContactCta } from "@/sections/home/ContactCta";
 import { FeaturedProducts } from "@/sections/home/FeaturedProducts";
 import { HeroHome } from "@/sections/home/HeroHome";
@@ -18,6 +19,7 @@ export default function Home() {
     <>
       <HeroHome />
       <CompanyIntro />
+      <DairyStoryGallery />
       <FeaturedProducts />
       <ServicesPreview />
       <WhyChooseUs />

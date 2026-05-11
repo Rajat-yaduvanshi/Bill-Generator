@@ -1,11 +1,13 @@
 import Image from "next/image";
 import { FadeUp } from "@/animations/FadeUp";
+import { MotionReveal } from "@/animations/MotionReveal";
 import { Badge } from "@/components/ui/Badge";
 import { Card } from "@/components/ui/Card";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { publicImageUrl } from "@/lib/assets/public-image-url";
 import { products } from "@/lib/data/products";
+import { DairyStoryGallery } from "@/sections/home/DairyStoryGallery";
 
 export function ProductGrid() {
   return (
@@ -19,9 +21,13 @@ export function ProductGrid() {
           />
         </FadeUp>
 
+        <div className="mt-12">
+          <DairyStoryGallery layout="strip" />
+        </div>
+
         <div className="mt-12 grid gap-8 lg:grid-cols-2">
           {products.map((product, index) => (
-            <FadeUp key={product.id} delay={index * 0.06}>
+            <MotionReveal key={product.id} delay={index * 0.08} variant="fadeScale">
               <Card className="overflow-hidden p-0">
                 <div className="grid gap-0 md:grid-cols-[1.1fr_1fr]">
                   <div className="relative min-h-[220px]">
@@ -48,7 +54,7 @@ export function ProductGrid() {
                   </div>
                 </div>
               </Card>
-            </FadeUp>
+            </MotionReveal>
           ))}
         </div>
       </Container>

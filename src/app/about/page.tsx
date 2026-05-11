@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { FadeUp } from "@/animations/FadeUp";
+import { MotionReveal } from "@/animations/MotionReveal";
 import { TeamPersonCard } from "@/components/about/TeamPersonCard";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { siteConfig } from "@/lib/data/company";
 import { founderMembers, leadershipTeam, technicalTeam } from "@/lib/data/team-leadership";
+import { DairyStoryGallery } from "@/sections/home/DairyStoryGallery";
 
 export const metadata: Metadata = {
   title: "About",
@@ -30,7 +32,11 @@ export default function AboutPage() {
           />
         </FadeUp>
 
-        <FadeUp delay={0.08} className="mt-12 grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+        <div className="mt-14">
+          <DairyStoryGallery layout="strip" />
+        </div>
+
+        <MotionReveal delay={0.04} variant="fadeScale" className="mt-12 grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
           <div className="rounded-3xl border border-border bg-muted/40 p-8 shadow-sm">
             <h2 className="text-xl font-semibold tracking-tight text-foreground">What we optimize for</h2>
             <ul className="mt-5 space-y-4 text-sm leading-relaxed text-muted-foreground">
@@ -56,7 +62,7 @@ export default function AboutPage() {
               </div>
             </dl>
           </div>
-        </FadeUp>
+        </MotionReveal>
 
         <FadeUp delay={0.1} className="mt-16">
           <h2 className="text-sm font-semibold uppercase tracking-[0.2em] text-primary">Leadership</h2>
@@ -107,12 +113,12 @@ export default function AboutPage() {
         <FadeUp delay={0.12} className="mt-16">
           <h2 className="text-sm font-semibold uppercase tracking-[0.2em] text-primary">Timeline</h2>
           <div className="mt-6 space-y-6 border-l border-border pl-6">
-            {milestones.map((m) => (
-              <div key={m.year} className="relative">
+            {milestones.map((m, i) => (
+              <MotionReveal key={m.year} delay={i * 0.1} variant="fadeUp" className="relative">
                 <span className="absolute -left-[29px] top-1.5 h-2.5 w-2.5 rounded-full border border-border bg-white" />
                 <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">{m.year}</p>
                 <p className="mt-1 text-sm leading-relaxed text-foreground">{m.text}</p>
-              </div>
+              </MotionReveal>
             ))}
           </div>
         </FadeUp>

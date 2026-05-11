@@ -1,4 +1,5 @@
 import { FadeUp } from "@/animations/FadeUp";
+import { MotionReveal } from "@/animations/MotionReveal";
 import { Card } from "@/components/ui/Card";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -19,7 +20,7 @@ export function Testimonials() {
 
         <div className="mt-12 grid gap-6 lg:grid-cols-3">
           {testimonials.map((t, index) => (
-            <FadeUp key={t.id} delay={index * 0.06}>
+            <MotionReveal key={t.id} delay={index * 0.08} variant="fadeScale" className="h-full">
               <Card hoverLift className="h-full p-7">
                 <p className="text-sm leading-relaxed text-foreground">“{t.quote}”</p>
                 <div className="mt-6 border-t border-border pt-5">
@@ -29,7 +30,7 @@ export function Testimonials() {
                   </p>
                 </div>
               </Card>
-            </FadeUp>
+            </MotionReveal>
           ))}
         </div>
       </Container>

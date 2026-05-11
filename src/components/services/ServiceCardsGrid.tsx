@@ -1,4 +1,4 @@
-import { FadeUp } from "@/animations/FadeUp";
+import { MotionReveal } from "@/animations/MotionReveal";
 import { Card } from "@/components/ui/Card";
 import { services } from "@/lib/data/services";
 import { ServiceIcon } from "@/sections/services/ServiceIcons";
@@ -17,7 +17,7 @@ export function ServiceCardsGrid({
   return (
     <div className="mt-12 grid gap-6 md:grid-cols-2">
       {services.map((service, index) => (
-        <FadeUp key={service.id} delay={index * staggerDelay}>
+        <MotionReveal key={service.id} delay={index * staggerDelay * 2.4} variant="slideRight">
           <Card className={cardClassName}>
             <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-muted">
               <ServiceIcon icon={service.icon} />
@@ -39,7 +39,7 @@ export function ServiceCardsGrid({
               </p>
             </div>
           </Card>
-        </FadeUp>
+        </MotionReveal>
       ))}
     </div>
   );

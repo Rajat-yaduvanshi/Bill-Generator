@@ -4,6 +4,7 @@ import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ServiceCardsGrid } from "@/components/services/ServiceCardsGrid";
 import { siteConfig } from "@/lib/data/company";
+import { DairyStoryGallery } from "@/sections/home/DairyStoryGallery";
 
 export const metadata: Metadata = {
   title: "Services",
@@ -21,6 +22,10 @@ export default function ServicesPage() {
             description="Whether you are adding chilling capacity or stabilizing an aging plant, we bring structured workflows, OEM-grade parts discipline, and reporting your wholesale partners can follow."
           />
         </FadeUp>
+
+        <div className="mt-14">
+          <DairyStoryGallery layout="strip" />
+        </div>
 
         <ServiceCardsGrid titleLevel="h2" cardClassName="flex h-full gap-4 p-7" staggerDelay={0.025} />
       </Container>

@@ -24,7 +24,7 @@ export function Footer() {
             <div className="mt-6 space-y-1 text-sm text-muted-foreground">
               <p>{siteConfig.address}</p>
               <p>
-                <a className="hover:text-foreground" href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}>
+                <a className="hover:text-foreground" href={`tel:${siteConfig.phone.replace(/[\s-]/g, "")}`}>
                   {siteConfig.phone}
                 </a>
               </p>

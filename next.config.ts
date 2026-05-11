@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  /** Hide the floating “N” dev indicator (bottom-left) in `next dev`. */
+  devIndicators: false,
   poweredByHeader: false,
   experimental: {
     optimizePackageImports: ["framer-motion"],

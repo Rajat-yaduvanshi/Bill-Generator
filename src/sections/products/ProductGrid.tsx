@@ -14,8 +14,8 @@ export function ProductGrid() {
         <FadeUp>
           <SectionHeading
             eyebrow="Catalog"
-            title="Industrial chiller families"
-            description="Each line can be tailored to refrigerant choice, footprint, controls platform, and redundancy. Below are representative configurations we deploy most often."
+            title="Chiller families for dairy and bulk milk operations"
+            description="Each line can be tailored to refrigerant choice, footprint, controls platform, and redundancy for collection, processing hold, and wholesale staging. Below are representative configurations we deploy most often."
           />
         </FadeUp>
 

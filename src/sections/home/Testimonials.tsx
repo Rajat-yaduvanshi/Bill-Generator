@@ -12,7 +12,7 @@ export function Testimonials() {
           <SectionHeading
             align="center"
             eyebrow="Testimonials"
-            title="Trusted by teams who measure reliability in quarters, not slogans."
+            title="Trusted by teams who measure cold chain in dispatch windows, not slogans."
             className="mx-auto"
           />
         </FadeUp>

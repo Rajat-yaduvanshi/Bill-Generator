@@ -19,7 +19,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://shridurga-ice.example"),
   title: {
-    default: `${siteConfig.name} — Ice & Chilling`,
+    default: `${siteConfig.name} — Dairy chilling & wholesale`,
     template: `%s — ${siteConfig.name}`,
   },
   description: siteConfig.tagline,

@@ -4,16 +4,16 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 const reasons = [
   {
-    title: "Disciplined delivery",
-    body: "Structured commissioning checklists, transparent sign-offs, and clean handover packs — built for audits and capex governance.",
+    title: "Hygienic, documented handovers",
+    body: "Clear startup routines, temperature logs, and dispatch discipline — so your wholesale partners see consistency batch to batch.",
   },
   {
-    title: "Industrial-grade design",
-    body: "Equipment selection driven by operating hours, fouling risk, redundancy strategy, and future expansion — not brochure ratings alone.",
+    title: "Duty-built chilling",
+    body: "Equipment choices driven by collection surges, storage hold times, and peak processing — not catalog ratings alone.",
   },
   {
-    title: "Service continuity",
-    body: "AMCs with measurable SLAs, digital service logs, and stocked critical spares to shorten mean time to restore.",
+    title: "Supply continuity",
+    body: "AMCs with responsive field support and stocked spares so cold-chain gaps do not become missed delivery windows.",
   },
 ];
 
@@ -24,8 +24,8 @@ export function WhyChooseUs() {
         <FadeUp>
           <SectionHeading
             eyebrow="Why Shri Durga"
-            title="Apple-smooth execution. Industrial seriousness."
-            description="We keep interfaces calm and motion purposeful — while engineering decisions stay conservative, documented, and plant-first."
+            title="Wholesale-grade reliability. Dairy-first thinking."
+            description="We combine calm operations with conservative engineering — temperature, hygiene, and dispatch commitments stay aligned with what bulk buyers actually measure."
             className="[&_.section-eyebrow]:text-primary-foreground/80"
             titleClassName="text-primary-foreground"
             descriptionClassName="text-primary-foreground/80"

@@ -3,8 +3,9 @@ export const siteConfig = {
   /** Public path — used in Navbar and site icons */
   logoSrc: "/images/brand/logo.png",
   shortName: "Shri Durga Ice",
-  tagline: "Industrial ice and chilling solutions you can rely on — quality, consistency, and dependable cold chain support.",
+  tagline:
+    "Milk processing and chilling, disciplined cold chain, and wholesale bulk supply — consistent quality and dependable dispatch for dairy buyers.",
   email: "info@shridurgaice.example",
   phone: "+91 98765-43210",
-  address: "Industrial Area, Near Cold Storage Complex — Locality as per your site, India",
+  address: "Near bulk collection and cold chain hub — update with your operating location, India",
 } as const;

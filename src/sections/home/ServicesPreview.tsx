@@ -11,8 +11,8 @@ export function ServicesPreview() {
         <FadeUp>
           <SectionHeading
             eyebrow="Services"
-            title="Lifecycle support that keeps capacity where you need it."
-            description="Installation through AMC — one accountable partner for mechanical integrity, controls health, and energy performance."
+            title="Keep your chilling plant and wholesale lanes running."
+            description="Installation through AMC — one accountable partner for chiller health, controls stability, and the uptime your bulk buyers expect."
           />
         </FadeUp>
 

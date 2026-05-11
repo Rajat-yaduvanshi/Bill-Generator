@@ -10,7 +10,7 @@ import { WhyChooseUs } from "@/sections/home/WhyChooseUs";
 
 export const metadata: Metadata = {
   title: "Home",
-  description: `${siteConfig.name} — ice, industrial chillers, installation, and lifecycle support.`,
+  description: `${siteConfig.name} — milk chilling, dairy processing support, wholesale bulk supply, installation, and lifecycle service.`,
 };
 
 export default function Home() {

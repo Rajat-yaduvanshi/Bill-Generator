@@ -4,7 +4,7 @@ import { siteConfig } from "@/lib/data/company";
 
 export const metadata: Metadata = {
   title: "Products",
-  description: `Explore industrial chillers from ${siteConfig.name} — air cooled, water cooled, oil, and process packages.`,
+  description: `Chiller packages from ${siteConfig.name} for dairies and bulk milk operations — air cooled, water cooled, oil, and process duty lines.`,
 };
 
 export default function ProductsPage() {

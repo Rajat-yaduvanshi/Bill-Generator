@@ -14,8 +14,8 @@ export function FeaturedProducts() {
         <FadeUp>
           <SectionHeading
             eyebrow="Products"
-            title="Featured industrial chillers"
-            description="Representative packages we deploy across pharma, food, metal, and chemical plants — configured to your duty points and redundancy needs."
+            title="Chiller lines built for dairies and bulk milk duty"
+            description="Representative packages sized for collection windows, processing peaks, and storage — configured to your thermal profile, redundancy needs, and wholesale dispatch rhythm."
           />
         </FadeUp>
 

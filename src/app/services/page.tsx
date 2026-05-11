@@ -7,7 +7,7 @@ import { siteConfig } from "@/lib/data/company";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: `Installation, maintenance, repair, and AMC programs by ${siteConfig.name}.`,
+  description: `Installation, maintenance, repair, and AMC for chilling plant and wholesale dairy operations by ${siteConfig.name}.`,
 };
 
 export default function ServicesPage() {
@@ -17,8 +17,8 @@ export default function ServicesPage() {
         <FadeUp>
           <SectionHeading
             eyebrow="Services"
-            title="Field services engineered around your operating calendar."
-            description="Whether you are ramping a new line or stabilizing an aging asset base, we bring structured workflows, OEM-grade parts discipline, and transparent reporting."
+            title="Field services around collection peaks, processing holds, and dispatch days."
+            description="Whether you are adding chilling capacity or stabilizing an aging plant, we bring structured workflows, OEM-grade parts discipline, and reporting your wholesale partners can follow."
           />
         </FadeUp>
 

@@ -4,25 +4,25 @@ export const testimonials: Testimonial[] = [
   {
     id: "1",
     quote:
-      "Commissioning was disciplined and well-documented. Our plant uptime improved measurably after the first quarter.",
+      "Dispatch windows are tight for us. Their chilling uptime and handover discipline made bulk offtake predictable again.",
     author: "R. Mehta",
-    role: "Plant Head",
-    company: "NovaForm Polymers",
+    role: "Procurement Lead",
+    company: "Northline Dairy Distributors",
   },
   {
     id: "2",
     quote:
-      "They engineered a process chiller package that met our validation pack without rework — rare in our industry.",
+      "They sized the process chiller line around our collection peaks and hold times — not a generic catalog block.",
     author: "Dr. S. Kapoor",
-    role: "Engineering Director",
-    company: "Vesta Bio Labs",
+    role: "Operations Director",
+    company: "Vesta Cooperative Dairy",
   },
   {
     id: "3",
     quote:
-      "AMC response has been consistent. The team understands industrial priorities, not just equipment manuals.",
+      "AMC crew understands cold chain first. When a circuit faulted before a wholesale load, they had us back under temperature fast.",
     author: "A. Khan",
-    role: "Facilities Manager",
-    company: "Atlas Metalworks",
+    role: "Cold Chain Manager",
+    company: "Atlas Institutional Foods",
   },
 ];

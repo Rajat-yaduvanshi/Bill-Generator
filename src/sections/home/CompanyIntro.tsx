@@ -9,15 +9,15 @@ export function CompanyIntro() {
         <FadeUp>
           <SectionHeading
             eyebrow="Who we are"
-            title="Engineering-first chiller partner for modern industry."
-            description="From concept to commissioning, we align thermal performance with your process constraints, safety standards, and operating economics — then stay on call through the asset lifecycle."
+            title="Your partner for milk chilling, processing support, and wholesale supply."
+            description="We keep milk at the right temperature through processing and storage, then coordinate bulk dispatch for institutional buyers, distributors, and dairy channels that need repeatability — not surprises."
           />
         </FadeUp>
         <FadeUp delay={0.08} className="mt-10 grid gap-6 md:grid-cols-3">
           {[
-            { kpi: "24/7", label: "Critical response mindset" },
-            { kpi: "ISO-ready", label: "Documentation discipline" },
-            { kpi: "Pan-India", label: "Field service footprint" },
+            { kpi: "24/7", label: "Cold-chain response when loads spike" },
+            { kpi: "Batch-first", label: "Clear handovers and dispatch records" },
+            { kpi: "Wholesale", label: "Bulk volumes aligned to buyer schedules" },
           ].map((item) => (
             <div key={item.label} className="rounded-2xl border border-border bg-white p-6 shadow-sm">
               <p className="text-2xl font-semibold tracking-tight text-primary">{item.kpi}</p>

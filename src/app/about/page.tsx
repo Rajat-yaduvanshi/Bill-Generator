@@ -8,14 +8,14 @@ import { founderMembers, leadershipTeam, technicalTeam } from "@/lib/data/team-l
 
 export const metadata: Metadata = {
   title: "About",
-  description: `Learn about ${siteConfig.name} — industrial chiller engineering, delivery, and lifecycle support.`,
+  description: `Learn about ${siteConfig.name} — dairy chilling, milk processing support, wholesale supply, and lifecycle service.`,
 };
 
 const milestones = [
-  { year: "2008", text: "Founded as a commissioning-first mechanical services team." },
-  { year: "2014", text: "Expanded into packaged chiller integration for process industries." },
-  { year: "2021", text: "Formalized nationwide AMC operations with digital service reporting." },
-  { year: "2026", text: "Investing in controls modernization and energy optimization programs." },
+  { year: "2008", text: "Founded as a commissioning-first team focused on milk chilling and collection-point reliability." },
+  { year: "2014", text: "Expanded into packaged chillers, bulk storage, and wholesale dispatch coordination for dairy buyers." },
+  { year: "2021", text: "Formalized nationwide AMC with digital service reporting aligned to cold-chain expectations." },
+  { year: "2026", text: "Investing in controls modernization, setpoint stability, and energy performance across processing and hold." },
 ];
 
 export default function AboutPage() {
@@ -25,8 +25,8 @@ export default function AboutPage() {
         <FadeUp>
           <SectionHeading
             eyebrow="About"
-            title={`${siteConfig.name} is built for long-run reliability.`}
-            description="We are a multidisciplinary team of application engineers, field technicians, and project managers — aligned around one outcome: stable thermal performance in real plant conditions."
+            title={`${siteConfig.name} is built for dependable milk chilling and wholesale supply.`}
+            description="We are application engineers, refrigeration technicians, and project managers — aligned around one outcome: stable temperatures from processing through bulk dispatch, in real dairy plant conditions."
           />
         </FadeUp>
 
@@ -34,9 +34,9 @@ export default function AboutPage() {
           <div className="rounded-3xl border border-border bg-muted/40 p-8 shadow-sm">
             <h2 className="text-xl font-semibold tracking-tight text-foreground">What we optimize for</h2>
             <ul className="mt-5 space-y-4 text-sm leading-relaxed text-muted-foreground">
-              <li>Safe startups, clean handovers, and operator clarity.</li>
-              <li>Energy performance that survives fouling and part-load reality.</li>
-              <li>Serviceability — because downtime is measured in minutes.</li>
+              <li>Hygienic startups, clean handovers, and clear operator runbooks for chilling and hold.</li>
+              <li>Temperature stability through collection surges, CIP cycles, and part-load operation.</li>
+              <li>Dispatch-ready serviceability — wholesale windows do not wait on spare parts roulette.</li>
             </ul>
           </div>
           <div className="rounded-3xl border border-border bg-white p-8 shadow-sm">
@@ -48,11 +48,11 @@ export default function AboutPage() {
               </div>
               <div>
                 <dt className="font-semibold text-foreground">Precision</dt>
-                <dd className="text-muted-foreground">Controls tuning and hydraulics matter as much as equipment tags.</dd>
+                <dd className="text-muted-foreground">Setpoints, hydraulics, and controls tuning matter as much as nameplate capacity for milk quality.</dd>
               </div>
               <div>
                 <dt className="font-semibold text-foreground">Partnership</dt>
-                <dd className="text-muted-foreground">We align incentives with uptime, not with change orders.</dd>
+                <dd className="text-muted-foreground">We align incentives with cold-chain uptime and wholesale commitments — not paperwork churn.</dd>
               </div>
             </dl>
           </div>
@@ -61,7 +61,7 @@ export default function AboutPage() {
         <FadeUp delay={0.1} className="mt-16">
           <h2 className="text-sm font-semibold uppercase tracking-[0.2em] text-primary">Leadership</h2>
           <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
-            Guided by operators who have lived commissioning, outages, and long-run plant economics.
+            Guided by people who have lived commissioning, peak collection nights, wholesale dispatch pressure, and long-run plant economics.
           </p>
 
           <div className="mt-12">

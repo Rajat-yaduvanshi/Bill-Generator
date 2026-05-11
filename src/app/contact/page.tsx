@@ -7,7 +7,7 @@ import { siteConfig } from "@/lib/data/company";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: `Contact ${siteConfig.name} for chiller projects, AMC, and engineering support.`,
+  description: `Contact ${siteConfig.name} for wholesale milk supply, chilling capacity, AMC, and dispatch planning.`,
 };
 
 export default function ContactPage() {
@@ -21,7 +21,7 @@ export default function ContactPage() {
           <FadeUp>
             <SectionHeading
               eyebrow="Contact"
-              title="Tell us about your duty points and timelines."
+              title="Tell us about volumes, chilling needs, and dispatch timelines."
               description="This site is static for now — use email or phone for fastest routing. A structured intake form will arrive when backend integration is enabled."
             />
             <div className="mt-8 space-y-3 text-sm text-muted-foreground">

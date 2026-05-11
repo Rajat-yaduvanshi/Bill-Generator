@@ -11,9 +11,11 @@ const AUTO_MS = 4500;
 
 type HeroImageSliderProps = {
   slides: readonly HeroSlide[];
+  /** Full-bleed behind hero copy (fills parent height). */
+  layout?: "card" | "background";
 };
 
-export function HeroImageSlider({ slides }: HeroImageSliderProps) {
+export function HeroImageSlider({ slides, layout = "card" }: HeroImageSliderProps) {
   const [index, setIndex] = useState(0);
   const reduceMotion = useReducedMotion();
 
@@ -30,10 +32,22 @@ export function HeroImageSlider({ slides }: HeroImageSliderProps) {
   const trackPct = slides.length * 100;
   const shiftPct = -(index / slides.length) * 100;
 
+  const isBackground = layout === "background";
+
   return (
-    <div className="relative w-full">
+    <div
+      className={cn(
+        "relative w-full",
+        isBackground && "h-full min-h-full",
+      )}
+    >
       <div
-        className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-border/80 bg-muted shadow-lg ring-1 ring-black/5"
+        className={cn(
+          "relative w-full overflow-hidden bg-muted",
+          isBackground
+            ? "absolute inset-0 min-h-full border-0 shadow-none ring-0"
+            : "aspect-[4/3] rounded-2xl border border-border/80 shadow-lg ring-1 ring-black/5",
+        )}
         aria-roledescription="carousel"
         aria-label="Facility and equipment photos"
       >
@@ -59,7 +73,7 @@ export function HeroImageSlider({ slides }: HeroImageSliderProps) {
                 alt={slide.alt}
                 fill
                 className="object-cover"
-                sizes="(max-width: 1024px) 100vw, 42rem"
+                sizes={isBackground ? "100vw" : "(max-width: 1024px) 100vw, 42rem"}
                 priority={i === 0}
               />
             </div>
@@ -67,7 +81,16 @@ export function HeroImageSlider({ slides }: HeroImageSliderProps) {
         </motion.div>
       </div>
 
-      <div className="mt-4 flex justify-center gap-2" role="tablist" aria-label="Choose slide">
+      <div
+        className={cn(
+          "flex justify-center gap-2",
+          isBackground
+            ? "pointer-events-auto absolute bottom-6 left-0 right-0 z-[2] sm:bottom-8"
+            : "mt-4",
+        )}
+        role="tablist"
+        aria-label="Choose slide"
+      >
         {slides.map((_, i) => (
           <button
             key={i}
@@ -79,6 +102,8 @@ export function HeroImageSlider({ slides }: HeroImageSliderProps) {
             className={cn(
               "h-2 rounded-full transition-[width,background-color] duration-300",
               i === index ? "w-8 bg-primary" : "w-2 bg-muted-foreground/35 hover:bg-muted-foreground/55",
+              isBackground && "shadow-sm ring-1 ring-black/10 backdrop-blur-sm dark:ring-white/10",
+              isBackground && i !== index && "!bg-background/80 hover:!bg-background/90",
             )}
           />
         ))}

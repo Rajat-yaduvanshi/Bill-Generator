@@ -19,11 +19,11 @@ export function ContactCta() {
           <div className="relative max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-primary">Get started</p>
             <h2 className="mt-3 text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-              Share your load profile — we will respond with a clear path forward.
+              Tell us your volumes and dispatch windows — we will map chilling capacity and supply options.
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-              Thermal sketches, redundancy needs, and site constraints welcome. Our engineers will propose options
-              aligned to your timeline and budget envelope.
+              Share expected bulk offtake, collection or processing schedule, and route constraints. We will respond with
+              a practical path for chilling, storage, and wholesale coordination.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <ButtonLink href="/contact" variant="primary">
